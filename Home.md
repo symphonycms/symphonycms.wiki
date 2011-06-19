@@ -1,0 +1,1 @@
+Welcome to the symphony-2 wiki!
