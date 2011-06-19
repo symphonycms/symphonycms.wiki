@@ -90,3 +90,9 @@ These values can be used with the filters above
 * `2010-05` should return nothing.
 * `2011-06-01` should return 2.
 * `2011-06-10 2:00pm` should return nothing.
+
+### Relative
+
+* "Last 24 hours", `later than or equal to now - 24 hours`
+* "In 6 weeks", `later than or equal to now + 6 weeks`
+* "Between now and 6 weeks", `now to now + 6 weeks`
