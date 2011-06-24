@@ -4,4 +4,4 @@
 
 ## Documentation
 
-* [[Creating API Documentation]]
+* [[Creating API Documentation]] with PHPDoc and JSDoc parsers
