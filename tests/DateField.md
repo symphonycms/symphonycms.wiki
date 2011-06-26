@@ -4,8 +4,8 @@
 
 * `later than`
 * `earlier than`
-* `later than or equal to`
-* `earlier than or equal to`
+* `equal to or later than`
+* `equal to or earlier than`
 * `to`
 
 ## Date formats
@@ -67,9 +67,9 @@ These values can be used with the filters above
 * `equal to or earlier than 2011` should return 1, 2, 3, 4.
 * `equal to or earlier than 2012` should return 1, 2, 3, 4, 5.
 * `equal to or earlier than 1960` should return 4.
-* `equal to or earlier than 2011-05` should return 1, 2, 3, 4.
-* `equal to or earlier than 2011-05-02` should return 2, 3, 4.
-* `equal to or earlier than 2010-05-10 1:00pm` should return 3, 4.
+* `equal to or earlier than 2011-05` should return 1, 3, 4.
+* `equal to or earlier than 2011-05-02` should return 3, 4.
+* `equal to or earlier than 2010-05-10 1:00pm` should return 4.
 * `equal to or earlier than 2011-05-10 11:00am` should return 3, 4.
 * `equal to or earlier than 2011-05-10 2:00pm` should return 1, 3, 4.
 * `equal to or earlier than 2011-06-01 8:00pm` should return 1, 2, 3, 4.
@@ -78,11 +78,11 @@ These values can be used with the filters above
 
 * `2011 to 2012` should return 1, 2, 5.
 * `2011-05 to 2012-05` should return 1, 2, 5.
-* `2011-05-01 to 2011-06-10` should return 1.
+* `2011-05-01 to 2011-06-10` should return 1, 2.
 * `2010-06-01 2:00pm to 2011-06-01 11:00pm` should return nothing.
 * `2010-05-01 11:00am to 2011` should return 1, 2, 3.
 * `2010-05-01 11:00am to 2011-05` should return 1, 3.
-* `2010-06-01 2:00am to 2010-06-01 9:30pm` should return 2.
+* `2010-06-01 12:00am to 2010-06-01 9:30pm` should return 2.
 
 ### Direct
 
@@ -90,6 +90,7 @@ These values can be used with the filters above
 * `2010-05` should return nothing.
 * `2011-06-01` should return 2.
 * `2011-06-10 2:00pm` should return nothing.
+* `1960-10-10 2:00am` should return 4.
 
 ### Relative
 
