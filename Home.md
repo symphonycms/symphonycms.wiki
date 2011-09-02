@@ -5,3 +5,9 @@
 ## Documentation
 
 * [[Creating API Documentation]] with PHPDoc and JSDoc parsers
+
+## Dev notes
+
+### Symphony 2.3
+
+* [[Dev Notes #1]] - Managers and parents.
