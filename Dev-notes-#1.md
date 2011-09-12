@@ -38,6 +38,7 @@ Some developers will be familiar with `$this->_Parent`, and hopefully more are f
 
 - The `AdministrationPage` class no longer has the `wrapFormElementWithError` function, use `Widget::wrapFormElementWithError` instead.
 - The `Author` class no longer contains the `loadAuthorFromUsername`, `loadAuthor` and `verifyToken` functions.
+- `General` class no longer contains `filemtimeSort`, `fileSort` or `fileSortR` functions. These were unused by Symphony and were quite ironically quite specific.
 - The `fieldDate` class no longer contains the `buildSimpleFilterSQL` function.
 
 ---
