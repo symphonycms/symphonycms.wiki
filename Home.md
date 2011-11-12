@@ -10,5 +10,10 @@
 
 ### Symphony 2.3
 
-* [[Dev Notes #1]] - Managers and parents.
+* [[Dev Notes #1]] - Managers and parents
 * [[Dev Notes #2]] - Multiple output parameters for Datasources, Publish Labels for fields
+* [[Dev Notes #3]] - Namespaces with localisation 
+
+### Specs
+
+* [[Providers Spec]]
