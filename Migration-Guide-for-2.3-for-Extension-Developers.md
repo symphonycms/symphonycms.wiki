@@ -14,7 +14,7 @@ This page serves a guide for extension developers who are updating their extensi
 
 ## Changed
 
-### __breaking__ `Manager` cleanup 
+### _breaking_ `Manager` cleanup 
 
 Symphony has a number of Managers that are used to retrieve information about various objects. In Symphony 2.3, I'm happy to say that all Managers are now static, and no longer need to be initialised. 
 
@@ -30,7 +30,7 @@ This can now be done as:
 The same goes for all functions of the `DatasourceManager`, `EntryManager`, `EmailGatewayManager`, `EventManager`, `FieldManager`, `PageManager`, `SectionManager` and `TextFormatterManager`.
 
 
-### __breaking__ `Field->processRawFieldData()` parameter order change
+### _breaking_ `Field->processRawFieldData()` parameter order change
 
 A new parameter has been added that allows this function to return a meaningful error message. For consistency, at the expense of backwards compatibility, the signature for this function has changed.
 
@@ -43,7 +43,7 @@ Symphony 2.3:
     public function processRawFieldData($data, &$status, &$message=null, $simulate=false, $entry_id=null) {
 
 
-### __breaking__  Translations transliterations
+### _breaking_  Translations transliterations
 
 Any translations prior to Symphony 2.3 will need to be updated to comply with a new syntax for the transliterations variable. This variable is now an associative array of `straight` and `regexp` keys, `straight` contains simple one for one changes, where `regexp` allows for more complex patterns. The Localisation Manager will be help extension developers with a smooth transition.
 
