@@ -12,7 +12,8 @@
 
 * [[Dev Notes #1]] - Managers and parents
 * [[Dev Notes #2]] - Multiple output parameters for Datasources, Publish Labels for fields
-* [[Dev Notes #3]] - Namespaces with localisation 
+* [[Dev Notes #3]] - Namespaces with localisation
+* [[Migration Guide for 2.3 for Extension Developers]]
 
 ### Specs
 
