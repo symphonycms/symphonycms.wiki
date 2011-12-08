@@ -45,12 +45,12 @@ Symphony 2.3:
 
 ### _breaking_  Translations transliterations
 
-Any translations prior to Symphony 2.3 will need to be updated to comply with a new syntax for the transliterations variable. This variable is now an associative array of `straight` and `regexp` keys, `straight` contains simple one for one changes, where `regexp` allows for more complex patterns. The Localisation Manager will be help extension developers with a smooth transition.
+Any translations prior to Symphony 2.3 will need to be updated to comply with a new syntax for the transliterations variable. This variable is now an associative array of `straight` and `regexp` keys, `straight` contains simple one for one changes, where `regexp` allows for more complex patterns. The Localisation Manager will be help extension developers with a smooth transition. See the difference; [Symphony 2.2.5](https://github.com/symphonycms/symphony-2/blob/2.2.5/symphony/lib/lang/lang.en.php) and [Symphony 2.3](https://github.com/symphonycms/symphony-2/blob/2.3beta1/symphony/lib/lang/transliterations.php).
 
 
 ### New Installer
 
-There are no longer dedicated `install.php` or `update.php` pages. All installer related logic, templates and updates are maintained within a single `/install` folder. Visiting `YOUR_SITE/install/` will automatically detect whether your install needs installing or updating.
+There are no longer dedicated `install.php` or `update.php` pages. All installer related logic, templates and updates are maintained within a single `/install` folder. Visiting `YOUR_SITE/install/` will automatically detect whether your site needs installing or updating.
 
 
 ### Other
@@ -60,7 +60,7 @@ There are no longer dedicated `install.php` or `update.php` pages. All installer
 
 ## Removed
 
-Some developers will be familiar with `$this->_Parent`, and hopefully more are familiar with `Symphony::Engine()` because in Symphony 2.3, `$this->_Parent` no longer exists.
+Some developers will be familiar with `$this->_Parent` and hopefully more are familiar with `Symphony::Engine()` because in Symphony 2.3 `$this->_Parent` no longer exists.
 
 ### Properties
 
