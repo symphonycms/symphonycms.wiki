@@ -57,6 +57,7 @@ There are no longer dedicated `install.php` or `update.php` pages. All installer
 
 - `AdministrationPage->Alert` will now return an `array` of `Alerts` instead of the `Alert` class (or `null`).
 - `AdministrationPage->appendFooter` is now known as `AdministrationPage->appendUserLinks`. It no longer provides a delegate.
+- `ExtensionManager->fetchStatus` now expects an array containing `handle` and `version` keys. This function now also returns an array of statuses.
 
 ## Removed
 
