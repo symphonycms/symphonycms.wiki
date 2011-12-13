@@ -93,7 +93,7 @@ Some developers will be familiar with `$this->_Parent` and hopefully more are fa
 ## Deprecated
 
 - **`Extension->about()`** is deprecated in favour of `extension.meta.xml` files. For more information read the [related issue](https://github.com/symphonycms/symphony-2/issues/767). There will be a dedicated article and generator available shortly to better describe these files and help you rapidly create them.
-- `Administration::instance()->saveConfig()` will be removed in Symphony 2.4, use `Configuration::write()` instead.
+- `Administration::instance()->saveConfig()` will be removed in Symphony 2.4, use `Symphony::Configuration()->write()` instead.
 - `AdministrationPage->__fetchAvailablePageTypes()` will be removed in Symphony 2.4, use `PageManager::fetchAvailablePageTypes()` instead.
 - `contentBlueprintsPages::typeUsed()` will be removed in Symphony 2.4, use `PageManager::hasPageTypeBeenUsed()` instead.
 - `FrontendPage::fetchPageTypes()` will be removed in Symphony 2.4, use `PageManager::fetchPageTypes()` instead.
