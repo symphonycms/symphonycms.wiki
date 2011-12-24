@@ -8,9 +8,10 @@ This page serves a guide for extension developers who are updating their extensi
 - A new class `JSON` is available. It currently has a single function, `convertToXML` that will convert a JSON string to XML.
 - The `Datasource` class now provides a `parseParamURL` function that takes a URL and evaluates any parameters to return a string.
 - The `Field` class provides a `buildRegexSQL` function that allows fields to quickly add `regexp:` support to filtering.
-- `FrontendPage` learned a new function, `setEnv` which is a setter for the `$_env` property
-- The `General` class now has a `deleteDirectory` function that will recursively remove a directory and all files inside these directories
+- `FrontendPage` learned a new function, `setEnv` which is a setter for the `$_env` property.
+- The `General` class now has a `deleteDirectory` function that will recursively remove a directory and all files inside these directories.
 - The `XSLTProcess` class has a `validate()` function that allows validation of XML files against a given schema.
+- Two new delegates, **PostQueryExecution** and **QueryExecutionError**, are fired when queries are run, and when they fail
 
 ## Changed
 
@@ -83,7 +84,7 @@ Some developers will be familiar with `$this->_Parent` and hopefully more are fa
 
 - The `AdministrationPage` class no longer has the `wrapFormElementWithError` function, use `Widget::wrapFormElementWithError` instead.
 - The `Author` class no longer contains the `loadAuthorFromUsername`, `loadAuthor` and `verifyToken` functions.
-- `General` class no longer contains `filemtimeSort`, `fileSort` or `fileSortR` functions. These were unused by Symphony and were quite ironically quite specific.
+- `General` class no longer contains `filemtimeSort`, `fileSort` or `fileSortR` functions. These were unused by Symphony and were ironically quite specific.
 - The `fieldDate` class no longer contains the `buildSimpleFilterSQL` function.
 
 ### Delegates
@@ -92,7 +93,7 @@ Some developers will be familiar with `$this->_Parent` and hopefully more are fa
 
 ## Deprecated
 
-- **`Extension->about()`** is deprecated in favour of `extension.meta.xml` files. For more information read the [related issue](https://github.com/symphonycms/symphony-2/issues/767). There will be a dedicated article and generator available shortly to better describe these files and help you rapidly create them.
+- **`Extension->about()`** is deprecated in favour of `extension.meta.xml` files. For more information read the [related issue](https://github.com/symphonycms/symphony-2/issues/767). There is a dedicated [`meta.xml` schema](http://symphonyextensions.com/schemas/extension/1.0/), [generator](http://symphonyextensions.com/generate/) and [lint tool](http://symphonyextensions.com/lint/) available to help developers make the switch.
 - `Administration::instance()->saveConfig()` will be removed in Symphony 2.4, use `Symphony::Configuration()->write()` instead.
 - `AdministrationPage->__fetchAvailablePageTypes()` will be removed in Symphony 2.4, use `PageManager::fetchAvailablePageTypes()` instead.
 - `contentBlueprintsPages::typeUsed()` will be removed in Symphony 2.4, use `PageManager::hasPageTypeBeenUsed()` instead.
