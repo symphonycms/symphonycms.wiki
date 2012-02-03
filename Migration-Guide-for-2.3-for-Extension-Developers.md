@@ -12,6 +12,7 @@ This page serves a guide for extension developers who are updating their extensi
 - The `General` class now has a `deleteDirectory` function that will recursively remove a directory and all files inside these directories.
 - The `XSLTProcess` class has a `validate()` function that allows validation of XML files against a given schema.
 - Two new delegates, **PostQueryExecution** and **QueryExecutionError**, are fired when queries are run, and when they fail
+- An old delegate, `Delete` has been renamed to `EntryPreDelete`. It now also has a matching `EntryPostDelete` delegate as well.
 
 ## Changed
 
@@ -90,6 +91,7 @@ Some developers will be familiar with `$this->_Parent` and hopefully more are fa
 ### Delegates
 
 - `AddElementToFooter` has been removed given there is no longer a Footer in the backend.
+- `Delete` has been renamed to `EntryPreDelete`.
 
 ## Deprecated
 
