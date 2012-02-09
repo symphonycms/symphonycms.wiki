@@ -1,3 +1,5 @@
+** This is being worked on in the [providers branch](https://github.com/brendo/symphony-2/tree/providers) **
+
 ## Symphony Providers Spec
 
 The Providers spec describes the concept of Symphony extensions extending core Symphony resources with new drivers. These resources include Datasources and Events initially, but the concept will apply to Database, Cacheable and Logging resources as well.
