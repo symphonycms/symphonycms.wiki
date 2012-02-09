@@ -1,4 +1,5 @@
-** This is being worked on in the [providers branch](https://github.com/brendo/symphony-2/tree/providers) **
+
+**This is being worked on in the [providers branch](https://github.com/brendo/symphony-2/tree/providers)**
 
 ## Symphony Providers Spec
 
