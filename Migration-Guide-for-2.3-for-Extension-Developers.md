@@ -12,7 +12,8 @@ This page serves a guide for extension developers who are updating their extensi
 - The `General` class now has a `deleteDirectory` function that will recursively remove a directory and all files inside these directories.
 - The `XSLTProcess` class has a `validate()` function that allows validation of XML files against a given schema.
 - Two new delegates, **PostQueryExecution** and **QueryExecutionError**, are fired when queries are run, and when they fail
-- An old delegate, `Delete` has been renamed to `EntryPreDelete`. It now also has a matching `EntryPostDelete` delegate as well.
+- An old delegate, `Delete` has been renamed to `EntryPreDelete`. It now also has a matching `EntryPostDelete` delegate as well
+- All `Widget` functions now use `General::ensureType` to ensure that all the arguments are of the correct type. You may get a number of exceptions along the lines of `Argument $type is not of type int, given string`. This should be trivial for you to update :)
 
 ## Changed
 
