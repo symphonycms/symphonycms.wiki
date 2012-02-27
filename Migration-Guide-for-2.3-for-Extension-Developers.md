@@ -14,6 +14,7 @@ This page serves a guide for extension developers who are updating their extensi
 - Two new delegates, **PostQueryExecution** and **QueryExecutionError**, are fired when queries are run, and when they fail
 - An old delegate, `Delete` has been renamed to `EntryPreDelete`. It now also has a matching `EntryPostDelete` delegate as well
 - All `Widget` functions now use `General::ensureType` to ensure that all the arguments are of the correct type. You may get a number of exceptions along the lines of `Argument $type is not of type int, given string`. This should be trivial for you to update :)
+- It is highly recommended and encourage that extension developers specify their table type and collation if they are creating new tables. Symphony uses `ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;` and you should too unless you know what you are doing (RE: ENGINE).
 
 ## Changed
 
@@ -61,6 +62,22 @@ There are no longer dedicated `install.php` or `update.php` pages. All installer
 - `AdministrationPage->Alert` will now return an `array` of `Alerts` instead of the `Alert` class (or `null`).
 - `AdministrationPage->appendFooter` is now known as `AdministrationPage->appendUserLinks`. It no longer provides a delegate.
 - `ExtensionManager->fetchStatus` now expects an array containing `handle` and `version` keys. This function now also returns an array of statuses.
+- The sort order for Sections is now stored in the config file, not in the database. This means that `$section->get('entry_order')` will now return `null`. A example sorting block will look like:
+
+	###### SORTING ######
+	'sorting' => array(
+	    'data_sources_index_sortby' => 'source',
+	    'data_sources_index_order' => 'asc',
+	    'events_index_sortby' => 'name',
+	    'events_index_order' => 'asc',
+	    'section_alpha_sortby' => 'id',
+	    'section_alpha_order' => 'desc',
+	    'section_beta_sortby' => '24',
+	    'section_beta_order' => 'desc',
+	    'section_gamma_sortby' => '23',
+	    'section_gamma_order' => 'asc',
+	),
+	########,
 
 ## Removed
 
