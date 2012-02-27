@@ -64,20 +64,10 @@ There are no longer dedicated `install.php` or `update.php` pages. All installer
 - `ExtensionManager->fetchStatus` now expects an array containing `handle` and `version` keys. This function now also returns an array of statuses.
 - The sort order for Sections is now stored in the config file, not in the database. This means that `$section->get('entry_order')` will now return `null`. A example sorting block will look like:
 
-	###### SORTING ######
-	'sorting' => array(
-	    'data_sources_index_sortby' => 'source',
-	    'data_sources_index_order' => 'asc',
-	    'events_index_sortby' => 'name',
-	    'events_index_order' => 'asc',
+	`'sorting' => array(
 	    'section_alpha_sortby' => 'id',
 	    'section_alpha_order' => 'desc',
-	    'section_beta_sortby' => '24',
-	    'section_beta_order' => 'desc',
-	    'section_gamma_sortby' => '23',
-	    'section_gamma_order' => 'asc',
-	),
-	########,
+	),`
 
 ## Removed
 
