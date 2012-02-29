@@ -6,6 +6,12 @@ Giel has superbly documented his suggested approach. Deserves full consideration
 
 * (Modules)[https://github.com/kanduvisla/symphony-2/wiki/Modules]
 
+### Providers
+
+Making things more extensible. Don't like logging? Provide a new logger. Don't like caching? provide new cache logic
+
+* [Providers](https://github.com/symphonycms/symphony-2/wiki/Providers-Spec)
+
 ### Object caching
 
 I have described this in some detail before. Not talking about page output caching, but internal caching in two ways. Firstly core objects (mostly the Managers) make lots of trips to the database to collect granular data. These should be optimised so that they can grab multiple rows (e.g. cache `tbl_fields` in an array rather than select rows individually). This decreases database queries, but increases memory. Secondly, we should be able to plug in different memory caches, which you can do in Wordpress, Drupal etc. This means these caches become available to multiple requests (across page loads).
