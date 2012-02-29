@@ -12,6 +12,10 @@ Making things more extensible. Don't like logging? Provide a new logger. Don't l
 
 * [Providers](https://github.com/symphonycms/symphony-2/wiki/Providers-Spec)
 
+### Password salting
+
+* [Implement New Password Hashing](https://github.com/symphonycms/symphony-2/issues/796)
+
 ### Object caching
 
 I have described this in some detail before. Not talking about page output caching, but internal caching in two ways. Firstly core objects (mostly the Managers) make lots of trips to the database to collect granular data. These should be optimised so that they can grab multiple rows (e.g. cache `tbl_fields` in an array rather than select rows individually). This decreases database queries, but increases memory. Secondly, we should be able to plug in different memory caches, which you can do in Wordpress, Drupal etc. This means these caches become available to multiple requests (across page loads).
@@ -24,3 +28,7 @@ We already have a Cache class which stores things into the `tbl_cache` table. Th
 
 * [Caching, APC and memcache (among others)](http://symphony-cms.com/discuss/thread/76907/)
 * [Slide #9, 15 Things To Make Symphony Better](http://nick-dunn.co.uk/assets/files/symphony/symposium-2011.15-things.pdf)
+
+### Allow backend URL to be changed
+
+* [Allow backend URL to be changed](https://github.com/symphonycms/symphony-2/issues/702)
