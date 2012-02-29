@@ -1,4 +1,4 @@
-This page is called roadmap but is not a roadmap. Collecting themes, ideas and suggestions for 2.4 and beyond.
+If anyone ever says "add it to the list", add it to The List.
 
 ### "Modules" and storing Pages and Sections as XML
 
