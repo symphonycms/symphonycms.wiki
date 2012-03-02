@@ -1,5 +1,8 @@
 If anyone ever says "add it to the list", add it to The List.
 
+### Improving error pages, logging and monitoring
+Does Symphony log every time it serves something other than a 200? 500s? 404s? What about 401s?
+
 ### Showing System Date in entry XML
 It has been suggested [many](http://symphony-cms.com/discuss/thread/24807/) [times](http://symphony-cms.com/discuss/thread/85118/), so seems sensible for there to be a `system-date` element, and perhaps even `system-author` element too, that can be included in the DS editor, much like `pagination`. Or add this to the `<entry>` along with its ID. Doesn't make sense having to use an extension to expose core concepts.
 
