@@ -8,6 +8,11 @@ A contentious one.
 
 * https://github.com/symphonycms/wg/wiki/Symphony-Relationships-Proposal
 
+### Improved routing with in-URL parameters
+Is there any way we can allow for in-URL parameters, such as
+
+    /my-page/:param1/sub-page/:param2
+
 ### Showing System Date in entry XML
 It has been suggested [many](http://symphony-cms.com/discuss/thread/24807/) [times](http://symphony-cms.com/discuss/thread/85118/), so seems sensible for there to be a `system-date` element, and perhaps even `system-author` element too, that can be included in the DS editor, much like `pagination`. Or add this to the `<entry>` along with its ID. Doesn't make sense having to use an extension to expose core concepts.
 
