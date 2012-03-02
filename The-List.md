@@ -1,5 +1,10 @@
 If anyone ever says "add it to the list", add it to The List.
 
+### Showing System Date in entry XML
+It has been suggested [many](http://symphony-cms.com/discuss/thread/24807/) [times](http://symphony-cms.com/discuss/thread/85118/), so seems sensible for there to be a `system-date` element, and perhaps even `system-author` element too, that can be included in the DS editor, much like `pagination`. Or add this to the `<entry>` along with its ID. Doesn't make sense having to use an extension to expose core concepts.
+
+<http://symphony-cms.com/discuss/thread/24807/>
+
 ### "Modules" and storing Pages and Sections as XML
 
 Giel has superbly documented his suggested approach. Deserves full consideration!
