@@ -2,7 +2,7 @@ This page serves a guide for extension developers who are updating their extensi
 
 ## New
 
-- A new manager, `PageManager` provides an interface for the `tbl_pages` and `tbl_page_types`
+- A new manager, `PageManager` provides an interface for the `tbl_pages` and `tbl_page_types`, it is recommended you use the manager instead of querying these tables (as they may not exist in the future)
 - A new backend page,`/ajax/handle/?string=Your String`, allows handles to be created that are consistent with Symphony's handle logic remotely. This page is only accessible by logged in Symphony Authors.
 - A new backend page, `/ajax/log/?error=An error occurred&url=path/to/your/javascript.js&line=22`, will create Log entries. This is currently being used in conjunction with `window.onerror`, which will write any Javascript errors that occur automatically to the log. Extensions are welcome to utilise this function as well. This page is only accessible by logged in Symphony Authors.
 - A new class `JSON` is available. It currently has a single function, `convertToXML` that will convert a JSON string to XML.
@@ -20,7 +20,7 @@ This page serves a guide for extension developers who are updating their extensi
 
 ### _breaking_ `Manager` cleanup 
 
-Symphony has a number of Managers that are used to retrieve information about various objects. In Symphony 2.3, I'm happy to say that all Managers are now static, and no longer need to be initialised. 
+Symphony has a number of Managers that are used to retrieve information about various objects. In Symphony 2.3, we're happy to say that all Managers are now static, and no longer need to be initialised. 
 
 Where you previously might of had:
 
@@ -31,7 +31,7 @@ This can now be done as:
 
     $entries = EntryManager::fetch(1);
 
-The same goes for all functions of the `DatasourceManager`, `EntryManager`, `EmailGatewayManager`, `EventManager`, `FieldManager`, `PageManager`, `SectionManager` and `TextFormatterManager`.
+The same goes for all functions of the `DatasourceManager`, `EntryManager`, `EmailGatewayManager`, `EventManager`, `FieldManager`, `PageManager`, `SectionManager` and `TextFormatterManager`. It is **highly recommended** that you use Managers to access objects as how these objects are stored and handled may change in the future.
 
 
 ### _breaking_ `Field->processRawFieldData()` parameter order change
@@ -86,7 +86,7 @@ Some developers will be familiar with `$this->_Parent` and hopefully more are fa
 - The `Manager` class has been removed. File based managers now inherit from a `FileResource` interface.
 - The `Section` class no longer have `$this->_Parent`, or `$this->_fieldManager` properties.
 - The `SectionManager` and `TextFormatter` classes no longer have `$this->_Parent`, nor require a parameter to initialise.
-- The `$context` passed to any delegate callback no longer includes a `parent` key
+- The `$context` passed to any delegate callback no longer includes a `parent` key. Where you might of used `$page = $context['parent']->Page;` in the past, you now will use `$page = Administration::instance()->Page;`.
 - Various classes used to provide a `CRLF` constant, this has now been removed in favour of using the PHP constant `PHP_EOL`.
 
 ### Functions
