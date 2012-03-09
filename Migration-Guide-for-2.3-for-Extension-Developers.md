@@ -1,5 +1,8 @@
 This page serves a guide for extension developers who are updating their extensions for Symphony 2.3. It highlights functionality that has been removed, changed or is new to this release. Functionality that has been deprecated is also in this guide for awareness of future development.
 
+See also:
+* [Nick's-upgrading-tips](Nick's updating tips)
+
 ## New
 
 - A new manager, `PageManager` provides an interface for the `tbl_pages` and `tbl_page_types`, it is recommended you use the manager instead of querying these tables (as they may not exist in the future)
