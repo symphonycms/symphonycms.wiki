@@ -8,13 +8,14 @@ This page serves a guide for extension developers who are updating their extensi
 - A new class `JSON` is available. It currently has a single function, `convertToXML` that will convert a JSON string to XML.
 - The `Datasource` class now provides a `parseParamURL` function that takes a URL and evaluates any parameters to return a string.
 - The `Field` class provides a `buildRegexSQL` function that allows fields to quickly add `regexp:` support to filtering.
-- `FrontendPage` learned a new function, `setEnv` which is a setter for the `$_env` property.
+- `FrontendPage` learned a two new functions, `setEnv` which is a setter for the `$_env` property and `Params`, which returns the `$_param` array.
+- `AdministrationPage` learned a new function, `getContext`, which returns the `$_context` array.
 - The `General` class now has a `deleteDirectory` function that will recursively remove a directory and all files inside these directories.
 - The `XSLTProcess` class has a `validate()` function that allows validation of XML files against a given schema.
 - Two new delegates, **PostQueryExecution** and **QueryExecutionError**, are fired when queries are run, and when they fail
 - An old delegate, `Delete` has been renamed to `EntryPreDelete`. It now also has a matching `EntryPostDelete` delegate as well
 - All `Widget` functions now use `General::ensureType` to ensure that all the arguments are of the correct type. You may get a number of exceptions along the lines of `Argument $type is not of type int, given string`. This should be trivial for you to update :)
-- It is highly recommended and encourage that extension developers specify their table type and collation if they are creating new tables. Symphony uses `ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;` and you should too unless you know what you are doing (RE: ENGINE).
+- It is highly recommended and encourage that extension developers specify their table type and collation if they are creating new tables. Symphony uses `ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;` and you should too unless you know what you are doing (RE: `ENGINE`).
 
 ## Changed
 
