@@ -1,4 +1,4 @@
-### Using `fetchNavigation()`, navigation group not appearing
+### I use `fetchNavigation()` but my navigation group is not appearing
 Ensure the group supplies a `type` of `content` (left) or `structure` (right)
 
 	array(
@@ -13,11 +13,11 @@ Make sure your extension.meta.xml file has a namespace on the `<extension>` elem
 	<extension id="dashboard" status="released" xmlns="http://symphony-cms.com/schemas/extension/1.0">
 
 
-### I still have to update release date in extension.driver.php?
-No way! You can now remove the `about()` function entirely, and keep meta data in the extension.meta.xml file.
+### Remove the `about()` function!
+You can now remove the `about()` function entirely, and keep meta data in the extension.meta.xml file.
 
 
-### My assets don't get appended to the page any more
+### My CSS/JS aren't appended to backend pages
 The context for the `initaliseAdminPageHead` delegate no longer includes a `parent`. You can now access the current `Page` object using:
 
 	Administration::instance()->Page;
@@ -25,7 +25,7 @@ The context for the `initaliseAdminPageHead` delegate no longer includes a `pare
 And instead of accessing context via `...->Page->_context`, you should use `...->Page->getContext()`.
 
 
-### You no longer need to create EntryManager/FieldManager/SectionManager objects
+### EntryManager/FieldManager/SectionManager are now static
 This look familiar?
 
 	$sm = new SectionManager(Administration::instance());
