@@ -2,7 +2,7 @@ This page serves a guide for extension developers who are updating their extensi
 
 See also:
 
-* [Nick's-upgrading-tips](Nick's updating tips)
+* [Nick's updating tips](Nick's-upgrading-tips) for the hackathon
 
 ## New
 
