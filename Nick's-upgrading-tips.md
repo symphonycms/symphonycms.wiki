@@ -69,5 +69,9 @@ The second parameter (value) is expected to be a string:
 
 Meh.
 
+## Make sure you're using correct collation when creating field tables!
+
+    ENGINE=MyISAM DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
 ### How do I fix a bug in Symphony integration?
 Check out the integration branch. Then create your own new branch, give it a sensible name like `new-buttons` if you're changing button styles. Make your changes, commit, and push. Then send a pull request, from your `new-buttons` branch into Symphony's `integration` branch. You can then create as many new branches as you wish and the pull requests will remain separate. If you do not create new branches and you submit a pull request, that pull request will include all subsequent commits! Not useful. So one branch per feature, each as a "sandboxed" pull.
