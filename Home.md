@@ -15,6 +15,13 @@
 * [[Dev Notes #3]] - Namespaces with localisation
 * [[Migration Guide for 2.3 for Extension Developers]]
 
+## PHP 5.4
+
+Rowan Lewis created a router file so that you can run Symphony off the built in server available in PHP 5.4. It's available in [this gist](https://gist.github.com/2012443). To run, add these files to your Symphony install and use with the following command from the root directory of your Symphony installation:
+
+    php -S localhost:8080 router.php
+
+
 ### Specs
 
 * [[Providers Spec]]
