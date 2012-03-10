@@ -100,6 +100,7 @@ Some developers will be familiar with `$this->_Parent` and hopefully more are fa
 - The `Author` class no longer contains the `loadAuthorFromUsername`, `loadAuthor` and `verifyToken` functions.
 - `General` class no longer contains `filemtimeSort`, `fileSort` or `fileSortR` functions. These were unused by Symphony and were ironically quite specific.
 - The `fieldDate` class no longer contains the `buildSimpleFilterSQL` function.
+- The `MySQL` class no longer has the `getLastError` function, this information is already available when an error occurs in the thrown `DatabaseException` via `getDatabaseErrorCode`, `getDatabaseErrorMessage` and `getQuery`.
 
 ### Delegates
 
