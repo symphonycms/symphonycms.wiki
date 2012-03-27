@@ -2,7 +2,7 @@ This page serves a guide for extension developers who are updating their extensi
 
 See also:
 
-* [Nick's updating tips](Nick's-upgrading-tips) for the hackathon
+* [Updating Extensions for Symphony 2.3](http://symphonyextensions.com/articles/updating-extensions-for-symphony-23/) on symphonyextensions.com
 
 ## New
 
