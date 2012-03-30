@@ -1,10 +1,14 @@
-## Test Cases
-
-* Issue [628](http://symphony-cms.com/discuss/issues/view/628/), [627](http://symphony-cms.com/discuss/issues/view/627/) - [[DateField]]
+* [[The List]] - Add it to the list!
+* [[Issue Tracker Tag Reference]]
 
 ## Documentation
 
 * [[Creating API Documentation]] with PHPDoc and JSDoc parsers
+
+### Specs
+
+* [[Providers Spec]]
+* [[Versioning API]]
 
 ## Dev notes
 
@@ -21,7 +25,6 @@ Rowan Lewis created a router file so that you can run Symphony off the built in 
 
     php -S localhost:8080 router.php
 
+## Test Cases
 
-### Specs
-
-* [[Providers Spec]]
+* Issue [628](http://symphony-cms.com/discuss/issues/view/628/), [627](http://symphony-cms.com/discuss/issues/view/627/) - [[DateField]]
