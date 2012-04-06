@@ -12,6 +12,7 @@ See also:
 - A new class `JSON` is available. It currently has a single function, `convertToXML` that will convert a JSON string to XML.
 - The `Datasource` class now provides a `parseParamURL` function that takes a URL and evaluates any parameters to return a string.
 - The `Field` class provides a `buildRegexSQL` function that allows fields to quickly add `regexp:` support to filtering.
+- The `FieldManager` class has a number of new functions that consolidate a lot of bespoke SQL queries throughout the system into clean functions, be sure to check them out!
 - `FrontendPage` learned a two new functions, `setEnv` which is a setter for the `$_env` property and `Params`, which returns the `$_param` array.
 - `AdministrationPage` learned a new function, `getContext`, which returns the `$_context` array.
 - The `General` class now has a `deleteDirectory` function that will recursively remove a directory and all files inside these directories.
