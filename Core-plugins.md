@@ -8,7 +8,7 @@ Duplicators allow creating new items (`on` by default), deleting existing items 
 
 The Duplicator functionality is provided as jQuery plugin bundled with the core and is available on all backend pages by default. Duplicators are based on ordered or unordered lists wrapped with a frame element:
 
-	<div class="frame"
+	<div class="frame">
 		<ol>
 			<li class="template" data-name="My template name" data-type="my-template-name">
 				<header>Title</header>
