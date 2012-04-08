@@ -18,6 +18,7 @@
 * [[Dev Notes #2]] - Multiple output parameters for Datasources, Publish Labels for fields
 * [[Dev Notes #3]] - Namespaces with localisation
 * [[Migration Guide for 2.3 for Extension Developers]]
+* [[Core plugins]] – Duplicators 
 
 ## PHP 5.4
 
