@@ -58,7 +58,11 @@ If you'd like to adjust the button label you can add a `data-remove` attribute t
 
 ## Collapsing items
 
-The plugin allow items to be collapsed by setting `collapsible: true`. It expects a `header` element which is used to toggle the item's state (opened or closed) and a `.content` area. If no content area is defined the plugin wraps all elements outside of the header with a `div.content` automatically.
+The plugin allow items to be collapsed by setting `collapsible: true`. It expects a `header` element which is used to toggle the item's state (opened or closed) and a `.content` area. 
+
+If no `header` exists, the plugin uses `:first child` as header. 
+
+If no content area is defined the plugin wraps all elements outside of the header with a `div.content` automatically.
 
 This is how collapsing works:
 
