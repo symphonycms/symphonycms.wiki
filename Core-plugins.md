@@ -18,11 +18,16 @@ The Duplicator functionality is provided as jQuery plugin bundled with the core 
 		</ol>
 	</div>
 
-	$('ol').symphonyDuplicator();
+	$('.frame').symphonyDuplicator();
 
-**Please note:** To maintain backwards compatibility the Duplicator is applied to the list and not the `.frame` element. If the frame is missing, it is added by the plugin automatically.
+**Please note:** To maintain backwards compatibility the Duplicator offers two APIs:
 
-Symphony does not offer helper functions to create that list. It's up to the developer to build the list based on their needs.
+1. New style: `$('.frame').symphonyDuplicator();`
+2. Old style: `$('ol').symphonyDuplicator();`
+
+If you are using the old API and don't wrap your list with `.frame` Symphony will add that element on the fly. It's recommended to use the new API. 
+
+Symphony does not offer helper functions to create that frame or list. It's up to the developer to build the markup based on their needs.
 
 ## Creating items
 
@@ -44,7 +49,7 @@ If you'd like to adjust the button label you can add a `data-add` attribute to y
 
 If you'd like to preselect a template in the select box, you can pass its unique identifier in the plugin call:
 
-	$('ol').symphonyDuplicator({
+	$('.frame').symphonyDuplicator({
 		preselect: 'my-data-type'
 	});
 
