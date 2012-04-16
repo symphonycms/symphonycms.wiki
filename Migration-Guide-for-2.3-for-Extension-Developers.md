@@ -3,6 +3,7 @@ This page serves a guide for extension developers who are updating their extensi
 See also:
 
 * [Updating Extensions for Symphony 2.3](http://symphonyextensions.com/articles/updating-extensions-for-symphony-23/) on symphonyextensions.com
+* [Markup Transition](https://github.com/symphonycms/symphony-2/wiki/Markup-Transition)
 
 ## New
 
