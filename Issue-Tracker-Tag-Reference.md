@@ -16,6 +16,10 @@ The "Needs Testing" tag implies that the work has been committed to the `integra
 
 Used when an issue is more of a request for a new feature, or an alteration on current behaviour. These issues are open for discussion until slapped with a tag with a higher value. It's always useful to get some background on why this feature request is important to you, and why you think that it's something that the core should provide rather than an extension (or if that's half the problem, it's not possible via the delegates). Symphony is a lean, mean, fighting machine and we like to keep it that way.
 
+### Enhancement
+
+Used when an issue regards enhancing a current feature, already in the codebase. As with Feature Requests, these issues are open for discussion until slapped with a tag with a higher value. It's always useful to get some background on why this enhancement is important to you, and why you think that it's something that the core should provide rather than an extension (or if that's half the problem, it's not possible via the delegates). Symphony is a lean, mean, fighting machine and we like to keep it that way.
+
 ### Task
 
 Sometimes there are things Symphony related, such as documentation or reviewing new technologies, that don't require any actual commits to the codebase but just need to be 'done'. This tasks can usually be picked up by anybody who would like to complete them!
