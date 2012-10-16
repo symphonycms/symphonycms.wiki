@@ -41,3 +41,11 @@ So we need to start to implement this in the core, and allow for backwards compa
 -	`RelationshipManager` like the existing `Managers`, will be responsible for all objects of it's type in Symphony.
 -	`Relationship` like existing `Objects`, is a base of functions for relationships.
 -	`RelationshipUI` is a base for how relationships will be displayed.
+
+##Suggestions (for current core)
+
+These are suggestions being made to the core (see this as a notes section for quick fixes and ideas).
+
+-	To allow the current UI to be used for creation and editing of related entries, provide another url-param to prevent rendering the navigation, header and footer, and only display the entries table. Kind of how SBL+ works, but not using JS to strip out unwanted HTML (see Issue #1456 for reference).
+
+-	When editing an entry from a filtered view, pre-populated fields should either be `disabled`, or be rendered with an extra class to allow easy targeting by css, `prefilled` for instance. This would allow control over creation of child entries.
