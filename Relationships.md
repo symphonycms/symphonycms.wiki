@@ -1,3 +1,15 @@
+##Current Behaviour
+
+1.	**Symphony's current handling is to allow fields to do all the relationship work.**
+	
+	There are lots of functions that have been redone in each field to allow for relationships between entries and sections. These functions need to be identified and moved into new over-arching classes.
+	
+2.	**Symphony's UI allows for creation of related entries already, I believe however that it is not really understood by the current relation fields.**
+	
+	Users can link through to related sections from index pages of sections. The related section is displayed filtered to only show the related entries.
+	
+	Creating an entry from this filtered view pre-populates the related fields within the entry. The UI for this is not great and not intuitive at the moment. Fixes are in place to better this a little, also issues are raised for other problems with the UI.
+
 ##The Underlying Problem
 
 Currently Symphony CMS has a problem with `Object` Relationships in that there is no underlying logic to how relationships should work. Many of the developers have an understanding of `ORM`, but due to the way Symphony's architecture works, there is currently no way of handling this at a core level. There are of course many functions throughout the core and in many extensions which try and handle this problem, and do it adequatley to some degree, but still fail in the larger scale.
