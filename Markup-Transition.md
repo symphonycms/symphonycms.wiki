@@ -5,8 +5,62 @@ Symphony 2.3 features a significantly improved UI over it's predecessors due to 
 ## HTML
 
 - The full HTML a typical Symphony page (excluding the content) is [here](https://gist.github.com/2377576)
-- *Something about Navigation*
-- *Something about Breadcrumbs*
+
+### Navigation
+
+Developers can decide which part (i.e. left or right) of the main navigation they can append items to. For each array element returned by `fetchNavigation()` you can set a `type` field to either `content` or `structure`.
+
+* `content` append the items to the _leftmost_ part of the navigation
+* `structure` append the items to the _rightmost_ part of the navigation
+
+**Example:**
+
+```
+public function fetchNavigation(){
+	$navigation = array(
+		'name' => __('Views'),
+		'children' => array(),
+		'type' => 'structure' // == right
+	);
+
+	// ...
+
+	return array($navigation);
+}
+```
+### Contextual actions
+
+We call "contextual actions" those that are triggered by the buttons sitting below the header (e.g. "Create new" or "Edit template").
+
+The most notable change here is to the signature of the [`appendSubheading`](https://github.com/symphonycms/symphony-2/blob/2.3/symphony/lib/toolkit/class.administrationpage.php#L197) method in `AdministrationPage`.
+
+* The old `$html` variable is now called `$actions` and is supposed to be an array of either `XMLElement`s or strings.
+* In order to maintain the backward compatibility, it is still possible to pass a single `XMLElement` object, although this feature is likely to be removed in Symphony 2.4.
+
+**Example:**
+
+```
+$this->appendSubheading($section->get('name'), array(
+	Widget::Anchor(__('Create New'), ... ),
+	Widget::Anchor(__('Edit Section'), ...)
+));
+
+### Breadcrumbs
+
+We are now supporting breadcrumbs, a navigation element that shows the user's current position in a hierarchy of pages.
+
+You can build your own breadcrumbs by using the [`insertBreadcrumbs`](https://github.com/symphonycms/symphony-2/blob/2.3/symphony/lib/toolkit/class.administrationpage.php#L257) method in `AdministrationPage`.
+
+* It accepts an array of either strings or `XMLElement`s that compose the whole path.
+* If the method has already been called before (and as such a path already exists), the new items are appended to the rightmost part of the breadcrumbs.
+
+We've also introduced a new object in `AdministrationPage` called `Context` which contains the breadcrumbs, the contextual actions and possibly a `Drawer`.
+
+### Footer
+
+* We are no longer using a footer throughout the backend, which means both the `AddElementToFooter` delegate and the `Footer` object in `AdministrationPage` have been removed.
+* As a matter of fact, we've also decided to get rid of the `AppendElementBelowView` delegate. You can achieve similar results by adding elements to `Content` (it is defined as usually in `AdministrationPage`).
+* All the user links (e.g. "Log out") have been moved to the top right corner, while the version is now maintained in the Extensions page.
 
 ### Apply
 
