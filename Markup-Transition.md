@@ -28,6 +28,7 @@ public function fetchNavigation(){
 	return array($navigation);
 }
 ```
+
 ### Contextual actions
 
 We call "contextual actions" those that are triggered by the buttons sitting below the header (e.g. "Create new" or "Edit template").
@@ -44,6 +45,7 @@ $this->appendSubheading($section->get('name'), array(
 	Widget::Anchor(__('Create New'), ... ),
 	Widget::Anchor(__('Edit Section'), ...)
 ));
+```
 
 ### Breadcrumbs
 
