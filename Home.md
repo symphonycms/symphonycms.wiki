@@ -30,9 +30,7 @@ Rowan Lewis created a router file so that you can run Symphony off the built in 
 
 * Issue [628](http://symphony-cms.com/discuss/issues/view/628/), [627](http://symphony-cms.com/discuss/issues/view/627/) - [[DateField]]
 
-## Relationships Proposal
+## Relationships
 
+* [[Investigating Relationships (by @designermonkey)]]
 * [[Relationships: Terminology]] - A must read to normalise our terminology
-* [[Relationships]] - General Notes and stuffs
-* [[Relationships: Current Fields]] - Current fields managing relationships, work in progress
-* [[Relationships: Proposal 1 (Unfinished)]] - A Proposal work in progress
