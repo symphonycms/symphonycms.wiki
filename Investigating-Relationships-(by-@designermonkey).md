@@ -48,7 +48,7 @@ The Selectbox Link field's intended usage is to be the child to parent link as d
 
 This 'freeing up' however, has had a detrimental effect on how developers have come to understand the workflow in Symphony, and this effect hasn't been helped by the severe lack of documentation on this workflow. This intended workflow is correct from a technical perspective, and we have a basic UI workflow to manage these relationships (being the index table view, inherited from the Section Link field), however the UI workflow isn't very intuitive, sufficient for ease of use, or user friendly, as has become apparent by how all of these newer relating fields have been designed and developed, and by how discussions have gone with many Symphony developers. We have to remember that because core level developers can understand relational logic, doesn't mean that the audience that Symphony is aimed at will also understand it; Our workflow is therefore broken.
 
-During discussion about this, Nils Hoerrmann (@nilshoerrmann) recently said to me that:
+During discussion about this, Nils Hörrmann (@nilshoerrmann) recently said to me that:
 
 >"From a UI and user point of view, this [parent containing relationships] is the most logical behaviour: I don't attach an article to my comment, I add my comment to an article"
 
