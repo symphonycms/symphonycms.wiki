@@ -13,25 +13,15 @@ Is there any way we can allow for in-URL parameters, such as
 
     /my-page/:param1/sub-page/:param2
 
-### Showing System Date in entry XML
-
-https://github.com/symphonycms/symphony-2/issues/983
-
 ### "Modules" and storing Pages and Sections as XML
-
 Giel has superbly documented his suggested approach. Deserves full consideration!
 
-* (Modules)[https://github.com/kanduvisla/symphony-2/wiki/Modules]
+* [Modules](https://github.com/kanduvisla/symphony-2/wiki/Modules)
 
 ### Providers
-
 Making things more extensible. Don't like logging? Provide a new logger. Don't like caching? provide new cache logic
 
 * [Providers](https://github.com/symphonycms/symphony-2/wiki/Providers-Spec)
-
-### Password salting
-
-* [Implement New Password Hashing](https://github.com/symphonycms/symphony-2/issues/796)
 
 ### Object caching
 
@@ -40,3 +30,10 @@ https://github.com/symphonycms/symphony-2/issues/1046
 ### Allow backend URL to be changed
 
 * [Allow backend URL to be changed](https://github.com/symphonycms/symphony-2/issues/702)
+
+### Multiple Sections Event
+The ability for an event to save to multiple sections, might be a nice extension idea similar to Union Datasource
+
+### Improving the Symphony API
+The Symphony API works, but it's far from elegant and varies between Manager to Manager. Various extensions, like SymQuery and SymQL have sprung up to try and fill the void for the `EntryManager`, but realistically the whole core needs to be reviewed
+- 
