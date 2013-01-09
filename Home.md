@@ -6,12 +6,12 @@
 
 * [[Creating API Documentation]] with PHPDoc and JSDoc parsers
 
-## Relationsips
+## Relationships
 
 * [[Investigating Relationships (by @designermonkey)]]
 * [[Relationships]]
 * [[Relationships: Current Fields]]
-* [[Relationships:-Terminology]]
+* [[Relationships: Terminology]] - A must read to normalise our terminology
 * [[Relationships: Proposal 1 (Unfinished)]]
 
 ### Specs
@@ -39,4 +39,3 @@ Rowan Lewis created a router file so that you can run Symphony off the built in 
 ## Test Cases
 
 * Issue [628](http://symphony-cms.com/discuss/issues/view/628/), [627](http://symphony-cms.com/discuss/issues/view/627/) - [[DateField]]
-* [[Relationships: Terminology]] - A must read to normalise our terminology
