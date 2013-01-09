@@ -1,9 +1,18 @@
 * [[The List]] - Add it to the list!
 * [[Issue Tracker Tag Reference]]
+* [[Contributing to Symphony]]
 
 ## Documentation
 
 * [[Creating API Documentation]] with PHPDoc and JSDoc parsers
+
+## Relationsips
+
+* [[Investigating Relationships (by @designermonkey)]]
+* [[Relationships]]
+* [[Relationships: Current Fields]]
+* [[Relationships:-Terminology]]
+* [[Relationships: Proposal 1 (Unfinished)]]
 
 ### Specs
 
@@ -18,7 +27,8 @@
 * [[Dev Notes #2]] - Multiple output parameters for Datasources, Publish Labels for fields
 * [[Dev Notes #3]] - Namespaces with localisation
 * [[Migration Guide for 2.3 for Extension Developers]]
-* [[Core plugins]] – Duplicators 
+* [[Core plugins]] – Duplicators
+* [[Markup Transition]] 
 
 ## PHP 5.4
 
@@ -29,8 +39,4 @@ Rowan Lewis created a router file so that you can run Symphony off the built in 
 ## Test Cases
 
 * Issue [628](http://symphony-cms.com/discuss/issues/view/628/), [627](http://symphony-cms.com/discuss/issues/view/627/) - [[DateField]]
-
-## Relationships
-
-* [[Investigating Relationships (by @designermonkey)]]
 * [[Relationships: Terminology]] - A must read to normalise our terminology
