@@ -64,6 +64,16 @@ We aim to maintain extension compatibility between all minor versions (2.3.1, 2.
 
 ### Code style
 
-In [the works](https://github.com/symphonycms/symphony-2/issues/859) to be officialised, but generally speaking, soft tabs of 4 spaces, braces on the same line as the condition/method, else if blocks on a new line, single return between function methods. Do you know [PHP Codesniffer](http://pear.php.net/package/PHP_CodeSniffer/)? We'd love to setup a coding style (probably PSR based) and use Codesniffer to help enforce it. [View forum discussion](http://getsymphony.com/discuss/thread/88539/1/)
+In [the works](https://github.com/symphonycms/symphony-2/issues/859) to be officialised, but generally speaking:
+
+- soft tabs of 4 spaces
+- braces on the same line as the condition/method
+- `else if` blocks on a new line
+- single return between function methods
+- `camelCase` method names
+
+Do you know [PHP Codesniffer](http://pear.php.net/package/PHP_CodeSniffer/)? We'd love to setup a coding style (probably PSR based) and use Codesniffer to help enforce it. [View forum discussion](http://getsymphony.com/discuss/thread/88539/1/)
+
+
 
 If anything is missing from here, please add it, or create an issue to elevate it to someone who can!
