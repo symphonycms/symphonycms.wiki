@@ -28,7 +28,7 @@
 * [[Dev Notes #3]] - Namespaces with localisation
 * [[Migration Guide for 2.3 for Extension Developers]]
 * [[Core plugins]] – Duplicators
-* [[Markup Transition]] 
+* [[Markup Transition]]
 
 ## PHP 5.4
 
@@ -39,3 +39,7 @@ Rowan Lewis created a router file so that you can run Symphony off the built in 
 ## Test Cases
 
 * Issue [628](http://symphony-cms.com/discuss/issues/view/628/), [627](http://symphony-cms.com/discuss/issues/view/627/) - [[DateField]]
+
+## General Tasks
+
+- Create Symphony 2.3 visual style guide.
