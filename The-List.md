@@ -35,5 +35,9 @@ https://github.com/symphonycms/symphony-2/issues/1046
 The ability for an event to save to multiple sections, might be a nice extension idea similar to Union Datasource
 
 ### Improving the Symphony API
+
 The Symphony API works, but it's far from elegant and varies between Manager to Manager. Various extensions, like SymQuery and SymQL have sprung up to try and fill the void for the `EntryManager`, but realistically the whole core needs to be reviewed
-- 
+
+### Documentation
+
+- Create Symphony 2.3 visual style guide – see [#949](https://github.com/symphonycms/symphony-2/issues/949).
