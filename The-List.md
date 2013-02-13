@@ -41,3 +41,4 @@ The Symphony API works, but it's far from elegant and varies between Manager to 
 ### Documentation
 
 - Create Symphony 2.3 visual style guide – see [#949](https://github.com/symphonycms/symphony-2/issues/949).
+- Create code style guide, adopting PSR – see [#859](https://github.com/symphonycms/symphony-2/issues/859). 
