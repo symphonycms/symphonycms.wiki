@@ -39,7 +39,3 @@ Rowan Lewis created a router file so that you can run Symphony off the built in 
 ## Test Cases
 
 * Issue [628](http://symphony-cms.com/discuss/issues/view/628/), [627](http://symphony-cms.com/discuss/issues/view/627/) - [[DateField]]
-
-## General Tasks
-
-- Create Symphony 2.3 visual style guide – see [#949](https://github.com/symphonycms/symphony-2/issues/949).
