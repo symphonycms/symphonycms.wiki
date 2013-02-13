@@ -42,4 +42,4 @@ Rowan Lewis created a router file so that you can run Symphony off the built in 
 
 ## General Tasks
 
-- Create Symphony 2.3 visual style guide.
+- Create Symphony 2.3 visual style guide – see #949.
