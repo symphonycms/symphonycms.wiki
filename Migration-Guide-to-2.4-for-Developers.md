@@ -1,0 +1,46 @@
+# Migration Guide to 2.4 for Developers
+
+The Symphony 2.4 release is coming, and being a major release there is going to be some changes that extension developers need to be aware of. This guide is designed to provide information to extension developers so that they can future proof their extensions **now**, or otherwise be aware of the coming changes.
+
+## Preparing for 2.4
+
+### We're moving to XML
+
+#### Sections
+
+Sections are being pulled out of the database and will stored on the filesystem as XML. These means that any extensions that are directly querying the database to add new field settings, (`tbl_fields` or `tbl_fields_{field_handle}`) need to stop and start using the [`FieldManager::saveSettings`](http://getsymphony.com/learn/api/2.3.1/toolkit/fieldmanager/#saveSettings) method which abstracts this for you.
+
+#### Pages
+
+Pages are also going to be pulled from the database out into flat XML files. Any extensions that are directly querying `tbl_pages` or `tbl_page_types`. You should be using the [`PageManager`](http://getsymphony.com/learn/api/2.3.1/toolkit/pagemanager/), which abstracts this. If there is something that the `PageManager` cannot do, please raise it on the issue tracker.
+
+#### Configuration
+
+The `config.php` file will no longer be PHP, but instead be an XML file. No API changes are anticipated for this change, but it's just an FYI for developers who may be doing something funky with this file.
+
+
+***
+
+
+### Check the deprecated functions
+
+Are you using deprecated functions, classes or variables in your current extension? You can always check the [API](http://getsymphony.com/learn/api/2.3.1/deprecated/) to make sure you are not. Clicking on any of these deprecated features will bring you to Github, where you can read the full comment about why it is deprecated, when it is going to be removed and what the migration path is.
+
+### PHP support
+
+We've dropped support for PHP 5.2 in this release, so the minimum version is PHP 5.3. Keep this in mind, this should open up your extension to [some newer functionality](http://www.php.net/manual/en/migration53.new-features.php)! That said if possible test your extension on PHP5.4 to make sure you aren't using any of the [backward incompatible changes](http://www.php.net/manual/en/migration54.incompatible.php) as this is quickly becoming more and more standard on server setups.
+
+### jQuery support
+
+We're moving to jQuery 1.9, potentially 2.0. You might want to check the [jQuery 1.9 upgrade guide](http://jquery.com/upgrade-guide/1.9/) if your extension is making heavy use of jQuery.
+
+### The Admin URL can now be changed
+
+No longer are users forced to have `/symphony` as the admin path. If you extension is relying on this being the path (say for loading assets via JS or something), then we recommend you migrate to using `SYMPHONY_URL` and `APPLICATION_URL`.
+
+- `SYMPHONY_URL` returns the `URL` + /symphony. This should be used whenever the a developer wants to link to the Symphony root
+- `APPLICATION_URL` returns the folder name for Symphony as an application (so the filesystem)
+
+
+
+#### More to come....
