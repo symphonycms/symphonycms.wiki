@@ -42,4 +42,5 @@ Rowan Lewis created a router file so that you can run Symphony off the built in 
 
 ## Test Cases
 
+* [Symphony Tests extension](https://github.com/symphonists/symphony_tests)
 * Issue [628](http://symphony-cms.com/discuss/issues/view/628/), [627](http://symphony-cms.com/discuss/issues/view/627/) - [[DateField]]
