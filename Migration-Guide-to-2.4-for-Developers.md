@@ -81,4 +81,18 @@ This is a list of functionality that has been removed and is no longer available
 - `ExtensionsAddToNavigation` has been removed. Extensions can provide navigation items through `Extension->fetchNavigation` instead
 
 ## Deprecated
-#### More to come....
+This functionality is all deprecated and due to be removed in Symphony 2.5.
+
+### Properties
+
+- `Entry->creationDate` has been deprecated since Symphony 2.3.1, use `$entry->get('creation_date')` instead.
+
+### Functions
+
+- `Symphony->customError` has been deprecated since Symphony 2.3.2, use `Symphony->throwCustomError` instead.
+- `Datasource->grab` has been deprecated since Symphony 2.3.1, use `Datasource->execute()` instead.
+
+
+### Delegate
+
+- `InitaliseAdminPageHead` will be removed. It was a typo, so the correct delegate `InitialiseAdminPageHead` is available
