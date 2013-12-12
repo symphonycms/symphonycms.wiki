@@ -32,7 +32,7 @@ We've dropped support for PHP 5.2 in this release, so the minimum version is PHP
 
 ### jQuery support
 
-We're moving to jQuery 1.9, potentially 2.0. You might want to check the [jQuery 1.9 upgrade guide](http://jquery.com/upgrade-guide/1.9/) if your extension is making heavy use of jQuery.
+We're using jQuery 2.0. You might want to check the [jQuery 1.9 upgrade guide](http://jquery.com/upgrade-guide/1.9/) if your extension is making heavy use of jQuery.
 
 ### The Admin URL can now be changed
 
@@ -41,6 +41,44 @@ No longer are users forced to have `/symphony` as the admin path. If you extensi
 - `SYMPHONY_URL` returns the `URL` + /symphony. This should be used whenever the a developer wants to link to the Symphony root
 - `APPLICATION_URL` returns the folder name for Symphony as an application (so the filesystem)
 
+## Removed
+This is a list of functionality that has been removed and is no longer available in Symphony 2.4.
 
+### Javascript
+- `Symphony.Message` has been removed, including it's methods `postMessage` and `clearMessage`. Use the `symphonyNotify` plugin instead.
 
+### Properties
+
+- `Field->_fields` has been renamed to `Field->_settings` for clarity
+
+### Constants
+
+- `DS_FILTER_AND` and `DS_FILTER_OR` have been removed. Use `Datasource::FILTER_AND` and `Datasource::FILTER_OR` instead
+- `LANGUAGE_ENABLED` and `LANGUAGE_DISABLED` have been removed, they were unused
+
+### Functions
+
+- `contentBlueprintsPages::typeUsed` has been removed, use `PageManager::hasPageTypeBeenUsed`
+- `mysql_date_diff` has been removed as Symphony 2.4 supports PHP5.4 only
+- `Administration::instance()->saveConfig` has been removed, use `Symphony::Configuration()->write()`
+- `AdministrationPage->__fetchAvailablePageTypes()` has been removed, use `PageManager::fetchAvailablePageTypes()`
+- `Symphony->resolvePage()` has been removed, use `PageManager::resolvePage()`
+- `Symphony->resolvePageTitle()` has been removed, use `PageManager::resolvePageTitle()`
+- `Symphony->resolvePagePath()` has been removed, use `PageManager::resolvePagePath()`
+- `EmailHelper->getMimeType` has been removed, use `General::getMimeType`
+- `Extension->about()` has been removed. Extensions should provide an `extension.meta.xml` file instead. There is a dedicated [`meta.xml` schema](http://symphonyextensions.com/schemas/extension/1.0/), [generator](http://symphonyextensions.com/generate/) and [lint tool](http://symphonyextensions.com/lint/) available to help developers make the switch
+- `Field->createSectionAssociation` has been removed, use `SectionManager::createSectionAssociation`
+- `Field->removeSectionAssociation` has been removed, use `SectionManager::removeSectionAssociation`
+- `FieldManager::fetchTypes` has been removed, use `FieldManager::listAll()`
+- `FrontendPage::fetchPageTypes()` has been removed, use `PageManager::fetchPageTypes()`
+- `FrontendPage::resolvePageFileLocation()` has been removed, use `PageManager::resolvePageFileLocation()`
+- `General::sendEmail` has been removed, use the `Email` class instead
+- `Section->fetchFilterableFields` has been removed, it was unused by Symphony
+- `Widget::wrapFormElementWithError` has been removed, use `Widget::Error`
+
+### Delegates
+
+- `ExtensionsAddToNavigation` has been removed. Extensions can provide navigation items through `Extension->fetchNavigation` instead
+
+## Deprecated
 #### More to come....
