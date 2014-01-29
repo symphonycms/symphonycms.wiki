@@ -23,6 +23,10 @@ No longer are users forced to have `/symphony` as the admin path. If you extensi
 - `SYMPHONY_URL` returns the `URL` + /symphony. This should be used whenever the a developer wants to link to the Symphony root
 - `APPLICATION_URL` returns the folder name for Symphony as an application (so the filesystem)
 
+### Add your own Cache driver
+
+### PDO arrives
+
 ## Removed
 This is a list of functionality that has been removed and is no longer available in Symphony 2.4.
 
