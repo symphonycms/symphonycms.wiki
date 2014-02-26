@@ -1,5 +1,3 @@
-# Migration Guide to 2.4 for Developers
-
 The Symphony 2.4 release is coming, and being a major release there is going to be some changes that extension developers need to be aware of. This guide is designed to provide information to extension developers so that they can future proof their extensions **now**, or otherwise be aware of the coming changes.
 
 ## Preparing for 2.4
