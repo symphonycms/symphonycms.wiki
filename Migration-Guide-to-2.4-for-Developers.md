@@ -6,7 +6,7 @@ The Symphony 2.4 release is coming, and being a major release there is going to 
 
 ### Check the deprecated functions
 
-Are you using deprecated functions, classes or variables in your current extension? You can always check the [API](http://getsymphony.com/learn/api/2.3.1/deprecated/) to make sure you are not. Clicking on any of these deprecated features will bring you to Github, where you can read the full comment about why it is deprecated, when it is going to be removed and what the migration path is.
+Are you using deprecated functions, classes or variables in your current extension? You can always check the [API](http://getsymphony.com/learn/api/2.3.6/deprecated/) to make sure you are not. Clicking on any of these deprecated features will bring you to Github, where you can read the full comment about why it is deprecated, when it is going to be removed and what the migration path is.
 
 ### PHP support
 
@@ -65,6 +65,7 @@ This is a list of functionality that has been removed and is no longer available
 ### Delegates
 
 - `ExtensionsAddToNavigation` has been removed. Extensions can provide navigation items through `Extension->fetchNavigation` instead
+- The `FrontendOutputPreGenerate` delegate now passes the `$xml` parameter as a `XMLElement` object instead of a string. This is a breaking change for anyone who used this delegate in the past and did general string functions on `$xml`. You will now be able to interact with this via the `XMLElement` class.
 
 ## Deprecated
 This functionality is all deprecated and due to be removed in Symphony 2.5.
