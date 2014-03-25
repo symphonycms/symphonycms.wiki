@@ -21,9 +21,11 @@ No longer are users forced to have `/symphony` as the admin path. If you extensi
 - `SYMPHONY_URL` returns the `URL` + /symphony. This should be used whenever the a developer wants to link to the Symphony root
 - `APPLICATION_URL` returns the folder name for Symphony as an application (so the filesystem)
 
-### Add your own Cache driver
+### Add your own Cache Driver
 
-### PDO arrives
+Symphony 2.4 allows developers to create their own caching interface, which can be used by extensions (and eventually the core) to cache information in their preferred way. By default, the caching option for Symphony is Database caching, but additional Cache interfaces can be created by extending the [`iCache`](https://github.com/symphonycms/symphony-2/blob/integration/symphony/lib/interface/interface.cache.php) interface.
+
+Extensions can tap into these new cache drivers with a new delegate, `AddCachingOpportunity`, and a new function on the `ExtensionManager`, `Symphony::ExtensionManager->getCacheProvider($key)`. See [APC_Cache](https://github.com/symphonists/apc_cache) and [`Remote Datasource`](https://github.com/symphonycms/remote_datasource/tree/integration) for an example
 
 ## Removed
 This is a list of functionality that has been removed and is no longer available in Symphony 2.4.
