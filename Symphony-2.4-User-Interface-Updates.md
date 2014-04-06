@@ -48,6 +48,7 @@ Symphony now bundles the following external libraries:
 
 ## JavaScript
 
+- **[Removed]** `Symphony.Message` has been removed, including it's methods `postMessage` and `clearMessage`. Use the `symphonyNotify` plugin instead
 - **[Removed]** Old duplicator API: make sure you wrap your item list in a `div.frame` and that you apply the duplicator to this element, e. g. `$('div.frame').symphonyDuplicator()`, see [2eb601ab0fea10b976479e8360753cb7c9624033](https://github.com/symphonycms/symphony-2/commit/2eb601ab0fea10b976479e8360753cb7c9624033)
 - **[Added]** AJAX page providing event documentation, `/symphony/ajax/event-documentation/?section=x&filters=y&name=z`
 - **[Changed]** Backend interactions ar now organised in views, using `Symphony.View, see [code documentation](https://github.com/symphonycms/symphony-2/blob/integration/symphony/assets/js/src/symphony.js#L85-L144)
