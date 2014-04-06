@@ -33,6 +33,7 @@
 ### Symphony 2.4
 
 * [[Migration Guide to 2.4 for Developers]]
+* [[Symphony 2.4 User Interface Updates]]
 
 ## PHP 5.4
 
