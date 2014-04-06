@@ -27,11 +27,12 @@ Symphony 2.4 allows developers to create their own caching interface, which can 
 
 Extensions can tap into these new cache drivers with a new delegate, `AddCachingOpportunity`, and a new function on the `ExtensionManager`, `Symphony::ExtensionManager->getCacheProvider($key)`. See [APC_Cache](https://github.com/symphonists/apc_cache) and [`Remote Datasource`](https://github.com/symphonycms/remote_datasource/tree/integration) for an example
 
+### User Interface updates
+
+There has been a number of updates how the UI is built and managed. These changes have been detailed in [[Symphony-2.4 User Interface Updates]].
+
 ## Removed
 This is a list of functionality that has been removed and is no longer available in Symphony 2.4.
-
-### Javascript
-- `Symphony.Message` has been removed, including it's methods `postMessage` and `clearMessage`. Use the `symphonyNotify` plugin instead.
 
 ### Properties
 
