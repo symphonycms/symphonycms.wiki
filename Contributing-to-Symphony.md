@@ -66,7 +66,7 @@ We aim to maintain extension compatibility between all minor versions (2.3.1, 2.
 
 In [the works](https://github.com/symphonycms/symphony-2/issues/859) to be officialised, but generally speaking:
 
-- soft tabs of 4 spaces
+- hard tabs
 - braces on the same line as the condition/method
 - `else if` blocks on a new line
 - single return between function methods
