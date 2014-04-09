@@ -2,17 +2,25 @@ The Symphony 2.4 release is coming, and being a major release there is going to 
 
 ## Preparing for 2.4
 
-### Check the deprecated functions
-
-Are you using deprecated functions, classes or variables in your current extension? You can always check the [API](http://getsymphony.com/learn/api/2.3.6/deprecated/) to make sure you are not. Clicking on any of these deprecated features will bring you to Github, where you can read the full comment about why it is deprecated, when it is going to be removed and what the migration path is.
-
 ### PHP support
 
 We've dropped support for PHP 5.2 in this release, so the minimum version is PHP 5.3. Keep this in mind, this should open up your extension to [some newer functionality](http://www.php.net/manual/en/migration53.new-features.php)! That said if possible test your extension on PHP5.4/5.5 to make sure you aren't using any of the [backward incompatible changes](http://www.php.net/manual/en/migration54.incompatible.php) as this is quickly becoming more and more standard on server setups.
 
+### Security
+
+Symphony 2.4 includes some changes regarding security. By default we now have XSRF added into the core and enabled by default for the backend and the frontend. Tokens will automatically be added to all forms on the frontend that use POST. You do not need to add this yourself.
+
+Please note that if you are posting data to Symphony and are not using XSRF tokens, the request will fail with an exception (in the backend), or an error message attached to your event.
+
+In addition, if an `Access-Control-Allow-Origin` or `X-Frame-Options` header has not been set on the frontend or backend, Symphony will automatically set this for you.
+
 ### jQuery support
 
 We're using jQuery 2.0. You might want to check the [jQuery 1.9 upgrade guide](http://jquery.com/upgrade-guide/1.9/) if your extension is making heavy use of jQuery.
+
+### Check the deprecated functions
+
+Are you using deprecated functions, classes or variables in your current extension? You can always check the [API](http://getsymphony.com/learn/api/2.3.6/deprecated/) to make sure you are not. Clicking on any of these deprecated features will bring you to Github, where you can read the full comment about why it is deprecated, when it is going to be removed and what the migration path is.
 
 ### The Admin URL can now be changed
 
@@ -26,6 +34,37 @@ No longer are users forced to have `/symphony` as the admin path. If you extensi
 Symphony 2.4 allows developers to create their own caching interface, which can be used by extensions (and eventually the core) to cache information in their preferred way. By default, the caching option for Symphony is Database caching, but additional Cache interfaces can be created by extending the [`iCache`](https://github.com/symphonycms/symphony-2/blob/integration/symphony/lib/interface/interface.cache.php) interface.
 
 Extensions can tap into these new cache drivers with a new delegate, `AddCachingOpportunity`, and a new function on the `ExtensionManager`, `Symphony::ExtensionManager->getCacheProvider($key)`. See [APC_Cache](https://github.com/symphonists/apc_cache) and [`Remote Datasource`](https://github.com/symphonycms/remote_datasource/tree/integration) for an example
+
+### Event messages
+
+By popular demand, events now include a unique ID for the message, allowing developers to accurately detect the errors that events return and respond accordingly:
+
+```xml
+<new-event result="error">
+    <message message-id="102">Entry encountered errors when saving.</message>
+    <title label="Title" type="missing" message-id="301" message="‘Title’ is a required field." />
+    <post-values />
+</new-event>
+```
+
+```php
+Class EventMessages {
+
+	const UNKNOWN_ERROR = 0;
+
+	const ENTRY_CREATED_SUCCESS = 100;
+	const ENTRY_EDITED_SUCCESS = 101;
+	const ENTRY_ERRORS = 102;
+	const ENTRY_MISSING = 103;
+
+	const SECTION_MISSING = 200;
+
+	const FIELD_MISSING = 301;
+	const FIELD_INVALID = 302;
+ 
+    const SECURITY_XSRF = 400;
+}
+```
 
 ### User Interface updates
 
