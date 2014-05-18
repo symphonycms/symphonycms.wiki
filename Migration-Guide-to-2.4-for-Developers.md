@@ -8,15 +8,15 @@ We've dropped support for PHP 5.2 in this release, so the minimum version is PHP
 
 ### Security
 
-Symphony 2.4 includes some changes regarding security. By default we now have XSRF added into the core and enabled by default for the backend and the frontend. Tokens will automatically be added to all forms on the frontend that use POST. You do not need to add this yourself.
+Symphony 2.4 includes some changes regarding security. By default we now have XSRF added into the core and enabled by default for the backend and the frontend. Tokens will automatically be added to all forms on the frontend that use POST. You do not need to add this yourself.  Please note that if you are posting data to Symphony and are not using XSRF tokens, the request will fail with an exception (in the backend), or an error message attached to your event.
 
-Please note that if you are posting data to Symphony and are not using XSRF tokens, the request will fail with an exception (in the backend), or an error message attached to your event.
+If you would like to disable XSRF support, set `enable_xsrf` in your configuration file to `no`.
 
 In addition, if an `Access-Control-Allow-Origin` or `X-Frame-Options` header has not been set on the frontend or backend, Symphony will automatically set this for you.
 
 ### jQuery support
 
-We're using jQuery 2.0. You might want to check the [jQuery 1.9 upgrade guide](http://jquery.com/upgrade-guide/1.9/) if your extension is making heavy use of jQuery.
+We're using jQuery 2.1.1. You might want to check the [jQuery 1.9 upgrade guide](http://jquery.com/upgrade-guide/1.9/) if your extension is making heavy use of jQuery.
 
 ### Check the deprecated functions
 
