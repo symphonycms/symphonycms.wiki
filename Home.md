@@ -16,6 +16,7 @@
 
 ### Specs
 
+* [[Caching Provider]]
 * [[Providers Spec]]
 * [[Versioning API]]
 
