@@ -1,12 +1,14 @@
 # Migration Guide to 2.5 for Developers
 
-The Symphony 2.5 is the start of [semantic versioning](http://semver.org), so these documents should become easier to consume and make the process of updating extensions or sites more transparent. This guide is designed to provide information to extension developers so that they can future proof their extensions for Symphony 2.5, or otherwise be aware of the coming changes.
+The Symphony 2.5 is the start of [semantic versioning](http://semver.org) and embracing PSR-2. We still have some way to go, but it's a foot in the right direction. This guide is designed to provide information to extension developers so that they can future proof their extensions for Symphony 2.5, or otherwise be aware of the coming changes.
 
 ## PHP
 
 ### Simplified launcher
 
-{todo}
+The `index.php` file has been significantly reduced, and the actual Symphony launcher can be overridden, by a new delegate, `ModifySymphonyLauncher`. If an extension creates the constant, `SYMPHONY_LAUNCHER`, with a function, that will be called by Symphony instead of the default Symphony launcher.
+
+This is also the first step in the right direction of being able to bootstrap Symphony simply.
 
 ### Associations
 
@@ -51,18 +53,41 @@ If you develop a field that uses the `collapsible` plugin, feel free to trigger 
 
 The new plugin, `affix` will make a element "sticky" on the page, in order to "follow" the scroll. This plugin is used in the section editor in order to make the Expand/Collapse button always visible.
 
+## Added
+This functionality was added in Symphony 2.5 and is available for anyone to use
+
+### Delegates
+- `ModifyFieldPublishWidget` when an field is about to be added to the Publish page
+- `ModifySymphonyLauncher` just before Symphony is launched
+
+### Functions
+- `XMLElement->validateChild` to validate `XMLElement` elements
+- `SectionEvent::createError(Field $field, $type, $message = null)` to quickly add error messages to Event XML
+- `General::substr` & `General::strlen`, which will use multibyte functions when available
+- `General::createXMLDateObject` now adds a UNIX timestamp attribute to the resulting element, `timestamp`
+- `Field->setAssociationContext(XMLElement &$wrapper)`
+- `Field->findRelatedEntries($entry_id)`
+- `Field->findParentRelatedEntries($field_id, $entry_id)`
+- `Field->prepareTextValue($data, $entry_id = null)`
+- `Field->prepareReadableValue($data, $entry_id)`
+
+### Constants
+- `iProvider::CACHE`, `iProvider::ASSOCIATION_UI`
+
 ## Removed
-This is a list of functionality that has been removed and is no longer available in Symphony 2.5
+This is a list of functionality that has been removed and is no longer available in Symphony 2.5.
+
+### Classes
+- All the Symphony 2.2 backwards compatible Event and Datasource classes have been removed from the `/toolkit/events` and `/toolkit/data-sources` directories.
 
 ### Properties
-
 - `Symphony::Engine()->Author` is now accessible via `Symphony::Author()`.
 - `Symphony::Engine()->Cookie` is now accessible via `Symphony::Cookie()`.
 
 ### Functions
-
 - `Symphony::Engine()->customError` has been removed, use `Symphony::Engine()->throwCustomError` instead
 
 ## Deprecated
+This functionality will be removed in a future release, it is recommended not to rely on it
 
-- `Field->fetchAssociatedEntryIDs()` has been depreacted,  use `Field->findRelatedEntries()` and/or `Field->findParentRelatedEntries()` instead.
+- `Field->fetchAssociatedEntryIDs()` has been deprecated,  use `Field->findRelatedEntries()` and/or `Field->findParentRelatedEntries()` instead.
