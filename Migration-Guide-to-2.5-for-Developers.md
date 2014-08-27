@@ -4,6 +4,10 @@ The Symphony 2.5 is the start of [semantic versioning](http://semver.org), so th
 
 ## PHP
 
+### Simplified launcher
+
+{todo}
+
 ### Associations
 
 Symphony 2.5 brings better control to field developers with regards to associations and how the data is displayed outside the publish sections. Until now, the only thing a field developer could do was to implement `prepareTableValue` method in the field class. It was not meant that way, but this method got relyed upon in many place in order to display the "text" representation of the field's actual value.
