@@ -87,7 +87,7 @@ This is a list of functionality that has been removed and is no longer available
 ### Functions
 
 - `contentBlueprintsPages::typeUsed` has been removed, use `PageManager::hasPageTypeBeenUsed`
-- `mysql_date_diff` has been removed as Symphony 2.4 supports PHP5.4 only
+- `mysql_date_diff` has been removed as Symphony 2.4 supports PHP5.3+
 - `Administration::instance()->saveConfig` has been removed, use `Symphony::Configuration()->write()`
 - `AdministrationPage->__fetchAvailablePageTypes()` has been removed, use `PageManager::fetchAvailablePageTypes()`
 - `Symphony->resolvePage()` has been removed, use `PageManager::resolvePage()`
