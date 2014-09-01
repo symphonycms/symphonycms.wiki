@@ -53,6 +53,25 @@ If you develop a field that uses the `collapsible` plugin, feel free to trigger 
 
 The new plugin, `affix` will make a element "sticky" on the page, in order to "follow" the scroll. This plugin is used in the section editor in order to make the Expand/Collapse button always visible.
 
+A normal usage of the affix plugin is to call it on the element(s) you want to make sticky.
+
+```js
+$('#my-sticky-thing').symphonyAffix();
+```
+
+By default, the elements will be restricted by the size of its immediate parent element. You can change this to any other element on the page by passing a container option which can be a string or a jQuery object.
+
+```js
+$('#my-sticky-thing').symphonyAffix({
+    container: 'body'
+});
+```
+
+## Other changes
+
+### Author & Textarea field
+The Author and Textarea field used to be outputted in the XML even if it had no value. This has changed in Symphony 2.5 so these fields are consistent with other core fields. If they have no value, they will be omitted from the XML.
+
 ## Added
 This functionality was added in Symphony 2.5 and is available for anyone to use
 
