@@ -12,6 +12,8 @@ This is also the first step in the right direction of being able to bootstrap Sy
 
 ### Associations
 
+#### Text Representations
+
 Symphony 2.5 brings better control to field developers with regards to associations and how the data is displayed outside the publish sections. Until now, the only thing a field developer could do was to implement `prepareTableValue` method in the field class. It was not meant that way, but this method got relyed upon in many place in order to display the "text" representation of the field's actual value.
 
 So it has been decided that this part of the public interface of the field should be split in order clearly state responsibilities. Mainly, the goals was:
@@ -35,6 +37,69 @@ But if your field holds complex data, you should not be afraid to play with the 
 As for backward compatibility, if the `prepareReadableValue` value returns an empty string, some old calls to `prepareTableValue` are left in the code base. This is a way of easing the pain a bit, but is not 100% backward compatible since it could break in some different ways.
 
 We will do our part to upgrade most of the existing extensions in order to comply with this new API, but feel free to fork and send a PR: it will boost your karma and help lots of people!
+
+#### Visual representations
+
+Symphony 2.5 also introduces the concept of association interface in order to help visualise relationships within the backend. There are two types of association UI:
+
+- **interfaces** visualise and manage existing entries
+- **editors** update existing and create new associated entries
+
+Extension developers can provide multiple association interfaces using Symphony providers in their `extension.driver.php`:
+
+```php
+private static $provides = array();
+
+public static function registerProviders()
+{
+    self::$provides = array(
+        'association-ui' => array(
+            'aui-handle1' => 'Name 1',
+            'aui-handle2' => 'Name 2'
+        ),
+        'association-editor' => array(
+            'aui-handle1' => 'Name 1'
+        }
+    );
+
+    return true;
+}
+
+public static function providerOf($type = null)
+{
+    self::registerProviders();
+
+    if (is_null($type)) {
+        return self::$provides;
+    }
+
+    if (!isset(self::$provides[$type])) {
+        return array();
+    }
+
+    return self::$provides[$type];
+}
+```
+
+Associative fields (select boxes, tags lists, Association Field) will automatically display an option to select these interfaces in the field settings. If you are creating your own associative field, you can use a new helper function to add it to your field settings as well:
+
+```php
+ $fieldset = new XMLElement('fieldset');
+ $this->appendAssociationInterfaceSelect($fieldset);
+ $this->appendShowAssociationCheckbox($fieldset);
+ $wrapper->appendChild($fieldset);
+```
+
+##### Association Context
+
+To do. 
+(Association data in Symphony environment + markup)
+
+##### Naming conventions
+
+To do.
+(Association Field, Association UI …)
+
 
 ### Check the deprecated functions
 
