@@ -111,7 +111,10 @@ This is a list of functionality that has been removed and is no longer available
 - The `FrontendOutputPreGenerate` delegate now passes the `$xml` parameter as a `XMLElement` object instead of a string. This is a breaking change for anyone who used this delegate in the past and did general string functions on `$xml`. You will now be able to interact with this via the `XMLElement` class.
 
 ## Deprecated
-This functionality is all deprecated and due to be removed in Symphony 2.5.
+This functionality is all deprecated and due to be removed in Symphony 2.5.0.
+
+### Functionality
+- The Dynamic XML Datasource has been deprecated from Symphony in favour of the [Remote Datasource](http://symphonyextensions.com/extensions/remote_datasource/) extension. You will no longer be able to create Dynamic XML Datasources from the Symphony Data Source editor. Existing Dynamic XML Datasources can be edited and will continue to function until Symphony 2.7.0.
 
 ### Properties
 
