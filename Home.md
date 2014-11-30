@@ -39,6 +39,9 @@
 ### Symphony 2.5
 * [[Migration Guide to 2.5 for Developers]]
 
+### Symphony 2.6
+* [[Migration Guide to 2.6 for Developers]]
+
 ## PHP 5.4
 
 Rowan Lewis created a router file so that you can run Symphony off the built in server available in PHP 5.4. It's available in [this gist](https://gist.github.com/2012443). To run, add these files to your Symphony install and use with the following command from the root directory of your Symphony installation:
