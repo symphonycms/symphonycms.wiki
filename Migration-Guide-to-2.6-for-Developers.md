@@ -67,23 +67,42 @@ All previous deprecations have been updated from their previous removal version 
 
 The next version of Symphony is likely to be 3.0.0. While it's details are still being fleshed out, it is likely that PHP 5.3 support will dropped to enable the use of Traits and updated Session functionality. At present we are suppressing `E_DEPRECATED` and `E_STRICT` errors. This will also be removed.
 
+We have also bumped our recommendation for MySQL to use 5.5+. Presently we are not using any newer features, but this gives us flexibility moving forward.
+
 ## Added
 This functionality was added in Symphony 2.6 and is available for anyone to use:
 
 ### Delegates
 
+- `AdminPagePreBuild` added just before the Administration Page is built.
+
 ### Functions
 
-### Constants
-
-## Removed
-This is a list of functionality that has been removed and is no longer available in Symphony 2.6:
-
-### Classes
+- `Field::canPublishFilter`
+- `Field::fetchSuggestionTypes`
+- `Field::fetchFilterableOperators`
+- `Field::displayFilteringOptions`
+- `Widget::Calendar`
 
 ### Properties
 
-### Functions
+- `AdministrationPage->Breadcrumbs` is now available to match all other `XMLElement` wrappers.
+
+## Removed
+No functionality has been removed in Symphony 2.6.0
 
 ## Deprecated
 This functionality is newly deprecated and new extensions should avoid:
+
+### Classes
+
+- `AjaxPage` is deprecated and due for removal in Symphony 3.0. Use `TextPage`, `XMlPage` or `JSONpage` instead.
+
+### Constants
+Many globals have been duplicated rightly as class constants. All previous globals have been deprecated in favour of the class constants.
+
+- `ResourceManager::RESOURCE_TYPE_DS` and `ResourceManager::RESOURCE_TYPE_EVENT`
+- `Profiler:: PROFILE_RUNNING_TOTAL` and `Profiler::PROFILE_LAP`
+- `General::CDATA_BEGIN` and `General::CDATA_END`
+- `Entry::__ENTRY_FIELD_ERROR__`, `Entry::__ENTRY_OK__` and `Entry::__ENTRY_FIELD_ERROR__`
+- `Extension::EXTENSION_NOT_INSTALLED`, `Extension::EXTENSION_REQUIRES_UPDATE`, `Extension::EXTENSION_DISABLED`, `Extension::EXTENSION_NOT_COMPATIBLE` and `Extension::EXTENSION_ENABLED`
