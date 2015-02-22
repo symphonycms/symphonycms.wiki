@@ -2,8 +2,9 @@
 * [[Issue Tracker Tag Reference]]
 * [[Contributing to Symphony]]
 
-## Documentation
+## Building
 
+* [[Building Symphony]]
 * [[Creating API Documentation]] with PHPDoc and JSDoc parsers
 
 ## Relationships
