@@ -6,6 +6,7 @@
 
 * [[Building Symphony]]
 * [[Creating API Documentation]] with PHPDoc and JSDoc parsers
+* [[Building the client assets files]]
 
 ## Relationships
 
