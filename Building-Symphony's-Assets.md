@@ -4,13 +4,13 @@ Symphony uses [gruntjs](http://gruntjs.com/) as its frontend build system. Every
 
 In order to get up and running with Grunt, you must install [nodejs](https://nodejs.org/). Be sure to also install [npm](https://www.npmjs.com) when installing nodejs.
 
-Once nodejs is installed and available in your PATH, you can install grunt as follow:
+Once nodejs is installed and available in your PATH, you can install the grunt cli as follow:
 
 ```
-npm install grunt -g
+npm install grunt-cli -g
 ```
 
-This step only needs to be run once on your machine since it will install grunt globally (that's why there is the -g flag)
+This step only needs to be run once on your machine since it will install grunt-cli globally (that's why there is the -g flag)
 
 In the root directory of the project, you should find a package.json file. This file contains the dependencies we need in order to run the gruntfile.js file. To install these dependencies run:
 
