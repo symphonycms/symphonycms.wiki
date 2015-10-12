@@ -4,6 +4,7 @@
 
 ## Building
 
+* [[Releasing Symphony]]
 * [[Building Symphony]]
 * [[Building Symphony's assets]]
 * [[Creating API Documentation]] with PHPDoc and JSDoc parsers
