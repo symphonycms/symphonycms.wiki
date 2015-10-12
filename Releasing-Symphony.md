@@ -38,5 +38,9 @@ This [wiki article](https://github.com/symphonycms/symphony-2/wiki/Creating-API-
 1. Create the release on [Symphony](http://getsymphony.com) via the backend
 2. Upload the newly created package
 3. Peruse the backload and update the 'New Features', 'Bug Fixes', 'Other' and 'Contributors' fields appropriately. This is important as it forms the [Release Notes](http://www.getsymphony.com/download/releases/version/2.6.3/)
-4. Create a Release on Github, copy across any highlights and attach the package.
 
+## Housekeeping
+
+- Create a Release on Github, copy across any highlights and attach the package.
+- Close any relevant issues and milestones on Github
+- Rebase `integration` onto `master` and _force push_ back to `integration` (this step might need refining, but it keeps history clean..)
