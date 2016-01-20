@@ -11,7 +11,7 @@
 
 ## Email
 
-[[Email in Symphony]]
+* [[Email in Symphony]]
 
 ## Relationships
 
