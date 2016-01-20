@@ -9,6 +9,10 @@
 * [[Building Symphony's assets]]
 * [[Creating API Documentation]] with PHPDoc and JSDoc parsers
 
+## Email
+
+[[Email in Symphony]]
+
 ## Relationships
 
 * [[Investigating Relationships (by @designermonkey)]]
