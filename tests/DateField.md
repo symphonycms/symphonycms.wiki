@@ -94,6 +94,6 @@ These values can be used with the filters above
 
 ### Relative
 
-* "Last 24 hours", `equal to or later than now - 24 hours`
-* "In 6 weeks", `equal to or later than now + 6 weeks`
-* "Between now and 6 weeks", `now to now + 6 weeks`
+* "Last 24 hours", `equal to or later than now -24 hours`
+* "In 6 weeks", `equal to or later than now +6 weeks`
+* "Between now and 6 weeks", `now to now +6 weeks`
