@@ -1,4 +1,4 @@
-The [Symphony 2 API documentation](http://symphony-cms.com/learn/api/2.2.1/) is generated from two separate parsers, one for PHP and another for JavaScript. Both result in almost identical XML, which is parsed by the API explorer page on the Symphony website.
+The [Symphony 2 API documentation](http://www.getsymphony.com/learn/api/) is generated from two separate parsers, one for PHP and another for JavaScript. Both result in almost identical XML, which is parsed by the API explorer page on the Symphony website.
 
 Follow these steps to produce API documentation.
 
