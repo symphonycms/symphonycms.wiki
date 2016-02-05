@@ -4,19 +4,20 @@ These steps outline creating a new Symphony release for the public to consume. T
 
 ## Tagging a new release
 
-1. Create a new migration for the new version, eg. `2.6.4` which should implement `getVersion` and `getReleaseNotes` methods
+1. Create a new migration for the new version, eg. `2.6.x` which should implement `getVersion` and `getReleaseNotes` methods
 2. Update the version constant in the project:
 - `package.json`
 - `composer.json`
 - `.htaccess` (optional)
 - `install/index.php`
-- `install/includes/htaccess.txt` (optional)
-- `LICENCE` (optional)
-- `symphony/assets/js/src/symphony.js` (optional)
+- `install/includes/htaccess.txt` (minor only)
+- `LICENCE` (minor only)
+- `symphony/assets/js/src/symphony.js` (minor only)
 3. Update the `README.md` file, replacing the version constant and updating any metadata as required
-4. Create a commit, usually `Release 2.6.x` and push to the corresponding branch. Testing at this point is recommended!
-5. Checkout the `master` branch and merge in the `2.6.4`
-6. Create an associated tag for the release, eg. `2.6.4`
+4. [Run grunt to build the assets](https://github.com/symphonycms/symphony-2/wiki/Building-Symphony%27s-Assets)
+5. Create a commit, usually `Release 2.6.x` and push to the corresponding branch. Testing at this point is recommended!
+6. Checkout the `master` branch and merge in the `2.6.x`
+7. Create an associated tag for the release, eg. `2.6.x`
 
 ### The `bundle`
 
