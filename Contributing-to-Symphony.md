@@ -64,15 +64,17 @@ We aim to maintain extension compatibility between all minor versions (2.3.1, 2.
 
 ### Code style
 
-In [the works](https://github.com/symphonycms/symphony-2/issues/859) to be officialised, but generally speaking:
+We aim to be PSR-2 Compatible in the future and we use `phpcs` in order to validate our PSR-1 compliance. This means:
 
-- hard tabs
-- braces on the same line as the condition/method
+- 4 spaces soft tabs
+- braces on a new line as the method
+- braces on the same line as the condition
 - `else if` blocks on a new line
-- single return between function methods
+- always indent single if clauses
+- single return between function/methods
 - `camelCase` method names
 
-Do you know [PHP Codesniffer](http://pear.php.net/package/PHP_CodeSniffer/)? We'd love to setup a coding style (probably PSR based) and use Codesniffer to help enforce it. [View forum discussion](http://getsymphony.com/discuss/thread/88539/1/)
+Do you know how to use [PHP Codesniffer](http://pear.php.net/package/PHP_CodeSniffer/)? Please help in fixing bugs!
 
 
 
