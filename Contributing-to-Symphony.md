@@ -20,7 +20,7 @@ At the time of writing, the latest version of Symphony should work on PHP5.2. Sy
 
 ### Pull Requests
 
-Great, you've made a fix or added something new? To make things easier for everyone ensure that your are submitting your pull request against the `integration` branch, which contains the bleeding edge code for Symphony. The `master` branch is the last full official release (not Betas or RCs).
+Great, you've made a fix or added something new? To make things easier for everyone ensure that your are submitting your pull request against the `version.number.x` or `integration` branches. `version.number.x` is a good place for bug fixes while `integration`, which contains the bleeding edge code for Symphony, is the place for experiments and new features. The `master` branch is the last full official release (not Betas or RCs). Never submitted against `master`
 
 1.	Create a new branch for each separate issue you want to work on, remembering to use a descriptive name
 	
