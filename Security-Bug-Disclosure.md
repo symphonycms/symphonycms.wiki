@@ -1,0 +1,3 @@
+We take the security and reliability of the CMS very seriously.
+
+If you ever find a security related problem, please report it to team@getsymphony.com before disclosing it to the public. We will work with you in order to fix the problem ASAP, and even backported it to old versions if necessary.
