@@ -1,6 +1,7 @@
 * [[The List]] - Add it to the list!
 * [[Issue Tracker Tag Reference]]
 * [[Contributing to Symphony]]
+* [[Security Bug Disclosure]]
 
 ## Building
 
