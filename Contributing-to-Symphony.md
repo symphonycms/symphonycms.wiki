@@ -16,7 +16,7 @@ Symphony does not have a unit testing suite. This is something that we would rea
 
 ## What server specifications should I be aiming for?
 
-At the time of writing, the latest version of Symphony should work on PHP5.2. Symphony 2.4 will [drop support for PHP 5.2](http://getsymphony.com/discuss/blog/entry/a-short-note-about-php52-support/) and focus on PHP5.3+. Symphony is built and tested on Apache and due to our limited resources, we don't wish to expand into Windows territory anytime soon.
+At the time of writing, the latest version of Symphony should work on PHP5.3-5.6. Symphony 2.4 will [drop support for PHP 5.2](http://getsymphony.com/discuss/blog/entry/a-short-note-about-php52-support/) and focus on PHP5.3+. Symphony is built and tested on Apache and due to our limited resources, we don't wish to expand into Windows territory anytime soon.
 
 ### Pull Requests
 
@@ -67,12 +67,13 @@ We aim to maintain extension compatibility between all minor versions (2.3.1, 2.
 We aim to be PSR-2 Compatible in the future and we use `phpcs` in order to validate our PSR-1 compliance. This means:
 
 - 4 spaces soft tabs
-- braces on a new line as the method
+- braces on a new line as the method or class definition
 - braces on the same line as the condition
-- `else if` blocks on a new line
+- `elseif` blocks on the same line
 - always indent single if clauses
-- single return between function/methods
+- return early
 - `camelCase` method names
+- multi-line arrays should use a trailing comma for the last array element
 
 Do you know how to use [PHP Codesniffer](http://pear.php.net/package/PHP_CodeSniffer/)? Please help in fixing bugs!
 
